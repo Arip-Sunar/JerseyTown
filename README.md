@@ -188,19 +188,19 @@ npm run dev
 ## 🎯 Project Roadmap
 
 - [x] Initial project structure.
-- [ ] Premium homepage design.
-- [ ] Responsive navigation.
-- [ ] Jersey discovery page.
-- [ ] Club and country collections.
-- [ ] Jersey filtering and search.
-- [ ] Jersey product details.
-- [ ] Interactive 3D jersey viewer.
-- [ ] Jersey customization.
-- [ ] User authentication.
-- [ ] Shopping cart and wishlist.
-- [ ] Checkout and payment integration.
-- [ ] Admin dashboard.
-- [ ] Deployment.
+- [x] Premium homepage design.
+- [x] Responsive navigation.
+- [x] Jersey discovery page.
+- [x] Club and country collections.
+- [x] Jersey filtering and search.
+- [x] Jersey product details.
+- [x] Interactive 3D jersey viewer.
+- [x] Jersey customization.
+- [x] User authentication.
+- [x] Shopping cart and wishlist.
+- [x] Checkout and payment integration.
+- [x] Admin dashboard.
+- [x] Deployment.
 
 ---
 
