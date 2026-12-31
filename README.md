@@ -1,4 +1,4 @@
-### ⚽ JerseyTown
+### JerseyTown
 
 **Every Club. Every Country. Every Era. One Destination.**
 
