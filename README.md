@@ -11,7 +11,7 @@ From the latest season kits to legendary retro jerseys, JerseyTown brings the wo
 
 ---
 
-## 🌍 About The Project
+## About The Project
 
 JerseyTown aims to create an interactive football jersey shopping experience where users can:
 
@@ -29,9 +29,9 @@ Our goal is to combine **football culture, modern e-commerce, and interactive 3D
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 🏟️ Global Jersey Collection
+### Global Jersey Collection
 
 - Club football jerseys.
 - National team jerseys.
